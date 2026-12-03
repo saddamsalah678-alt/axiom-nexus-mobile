@@ -1,3 +1,4 @@
+
 name: Build AXIOM NEXUS APK
 
 on:
@@ -29,6 +30,8 @@ jobs:
 
       - name: Setup Android
         uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools'
 
       - name: Install SDK
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
